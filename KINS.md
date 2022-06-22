@@ -1,4 +1,5 @@
 ## Theory
 
-[KINS: knowledge injection via network structuring](https://apice.unibo.it/xwiki/bin/view/Publications/KinsCilc2022)
+[KINS: knowledge injection via network structuring.](https://apice.unibo.it/xwiki/bin/view/Publications/KinsCilc2022)
+
 KINS is a SKI algorithm based on ###structuring###. This means that the injection step consists in creating ad-hoc layers (modules) from the prior symbolic knowledge which mimic the behavior of the provided formulae. One can decide at which layer from the starting predictor inject the new modules.
