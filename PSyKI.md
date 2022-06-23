@@ -1,6 +1,11 @@
 ## Overall design
 
 The design of PSyKI is inspired by a common SKI workflow that has been derived analyzing SKI algorithms from the literature.
+There are 4 macro stages during SKI:
+- the first one is straight forward and it consists in __parsing__ the symbolic knowledge into some data structure like an AST (abstract syntax tree);
+- then there is the need to pass from crispy logic rules (they can be either true or false, there is no in-between) to a continuous interpretation (usually into [0, 1] range) to later inject them into a sub-symbolic predictor, we call this step __fuzzification__;
+- the __injection__ stage is algorithm-specific, however the vast majority of literature works fall back into three macro families (_constraining_, _structuring_, _embedding_). The output of this step is a predictor capable of exploiting the prior knowledge;
+- finally __training__ is virtually always required.
 
 ![SKI workflow](https://raw.githubusercontent.com/psykei/psyki-python/main/wiki/figures/psyki/ski-workflow.svg)
 
