@@ -1,6 +1,6 @@
 ## Overall design
 
-PSyKI is designed around the concept of *Injector*. An *Injector* is a SKI algorithm for a specific predictor. The user can *inject* prior symbolic knowledge encoded in a set of *Formula* and obtain a new predictor that is able to exploit the knowledge during the training.
+PSyKI is designed around the concept of __Injector__. An __Injector__ is a SKI algorithm for a specific predictor. The user can _inject_ prior symbolic knowledge encoded in a set of __Formula__ and obtain a new predictor that is able to exploit the knowledge during the training.
 
 ## Design
 
