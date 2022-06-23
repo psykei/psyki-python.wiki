@@ -18,12 +18,7 @@ injector = NetworkComposer(my_neural_network, feature_variable_map)
 ```
 For instance:
 ```python
-feature_variable_map = {
-                        'PL': 0,
-                        'PW': 1,
-                        'SL': 2,
-                        'SW': 3
-                       }
+feature_variable_map = {'PL': 0, 'PW': 1, 'SL': 2, 'SW': 3}
 ```
 is a mapping for the well known iris dataset (PL is petal length, etc.).
 
