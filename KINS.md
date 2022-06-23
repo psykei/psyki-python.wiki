@@ -71,7 +71,7 @@ formulae = [get_formula_from_string(rule) for rule in get_rules('iris')]
 input_layer = Input((4,))
 predictor = get_mlp(input_layer, 3, 3, 32, 'relu', 'softmax')
 predictor = Model(input_layer, predictor)
-injector = NetworkComposer(predictor, variable_mapping, 2)
+injector = NetworkComposer(predictor, variable_mapping, layer=2)
 new_predictor = injector.inject(formulae)
 new_predictor.compile('adam', loss='sparse_categorical_crossentropy', metrics=['accuracy'])
 new_predictor.fit(train_x, train_y, batch_size=BATCH_SIZE, epochs=EPOCHS, verbose=VERBOSE)
