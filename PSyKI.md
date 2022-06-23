@@ -1,4 +1,4 @@
-## Overall design
+## Theory
 
 The design of PSyKI is inspired by a common SKI workflow that has been derived analyzing SKI algorithms from the literature.
 There are 4 macro stages during SKI:
@@ -9,7 +9,7 @@ There are 4 macro stages during SKI:
 
 ![SKI workflow](https://raw.githubusercontent.com/psykei/psyki-python/main/wiki/figures/psyki/ski-workflow.svg)
 
-## Design
+## Overall design
 
 Following the previous workflow, we designed PSyKI in such a way to offer support (an abstraction) to each stage of the workflow.
 The main entity of PSyKI is the __Injector__. An __Injector__ is a SKI algorithm for a specific predictor. The user can _inject_ prior symbolic knowledge encoded in a set of __Formula(e)__ and obtain a new predictor that is able to exploit the knowledge during the training (and after it). An __Injector__ requires a __Fuzzifier__ to map crispy logic formulae into a continuous interpretation.
@@ -19,5 +19,3 @@ The main entity of PSyKI is the __Injector__. An __Injector__ is a SKI algorithm
 A __Formula__ is a visitable data structure that encodes one logic rule written in a specific logic formalism.
 Right now there is support for Datalog formulae (with negation but without function symbols, aka no recursion).
 A __Fuzzifier__ transforms a __Formula__ into a sub-symbolic object (e.g., ad-hoc layers of neural networks, continuous functions, etc.).
-
-![Formula structure](https://github.com/MatteoMagnini/ski-extraamas-2022/blob/87fc48ed4f306e7688caf6f0f754904e1c9959f4/figures/grammar.svg)
