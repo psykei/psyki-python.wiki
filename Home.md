@@ -14,7 +14,7 @@ This is still a working project, right now there are just two SKI algorithms imp
 
 ## Wiki
 
-- [PSyKI](https://github.com/psykei/psyki-python/wiki/PSyKI-API) gives an overview on the design;
+- [PSyKI](https://github.com/psykei/psyki-python/wiki/PSyKI) gives an overview on the design;
 - [KINS](https://github.com/psykei/psyki-python/wiki/KINS) detailed explanation of the algorithm and its API;
 - [KILL](https://github.com/psykei/psyki-python/wiki/KILL) detailed explanation of the algorithm and its API.
 
