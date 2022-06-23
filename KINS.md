@@ -38,3 +38,41 @@ new_predictor = injector.inject(my_formulae)
 ```
 
 ![kins api](https://raw.githubusercontent.com/psykei/psyki-python/main/wiki/figures/kins/api.svg)
+
+### Running example
+
+```python
+import unittest
+from sklearn.datasets import load_iris
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import OneHotEncoder
+from tensorflow.keras import Input, Model
+from tensorflow.python.framework.random_seed import set_random_seed
+from psyki.logic.datalog.grammar.adapters.antlr4 import get_formula_from_string
+from psyki.ski.injectors import NetworkComposer
+from test.resources.rules import get_rules
+from test.utils import get_mlp
+
+
+EPOCHS = 50
+BATCH_SIZE = 8
+VERBOSE = 0
+x, y = load_iris(return_X_y=True, as_frame=True)
+encoder = OneHotEncoder(sparse=False)
+encoder.fit_transform([y])
+dataset = x.join(y)
+train, test = train_test_split(dataset, test_size=0.5, random_state=0)
+train_x, train_y = train.iloc[:, :-1], train.iloc[:, -1]
+test_x, test_y = test.iloc[:, :-1], test.iloc[:, -1]
+variable_mapping = {'PL': 0, 'PW': 1, 'SL': 2, 'SW': 3}
+
+set_random_seed(0)
+formulae = [get_formula_from_string(rule) for rule in get_rules('iris')]
+input_layer = Input((4,))
+predictor = get_mlp(input_layer, 3, 3, 32, 'relu', 'softmax')
+predictor = Model(input_layer, predictor)
+injector = NetworkComposer(predictor, variable_mapping, 2)
+new_predictor = injector.inject(formulae)
+new_predictor.compile('adam', loss='sparse_categorical_crossentropy', metrics=['accuracy'])
+new_predictor.fit(train_x, train_y, batch_size=BATCH_SIZE, epochs=EPOCHS, verbose=VERBOSE)
+```
