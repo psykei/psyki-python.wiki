@@ -16,5 +16,13 @@ To create a new KINS injector the user must provide a prior neural network built
 ```python
 injector = NetworkComposer(my_neural_network)
 ```
+By default the _fuzzifier_ of this injector is __SubNetworkBuilder__.
+This means that the provided formulae will be encoded into ad-hoc layers following a well defined mapping from crisp logic rules into a continuous interpretation in such a way that each module outputs a value close to 1 if the evaluation of the formula is true, 0 otherwise.
+For more details about this fuzzification we suggest to read the [paper](https://apice.unibo.it/xwiki/bin/view/Publications/KinsCilc2022).
+
+The user can inject a set of __Formula__e and obtain a new predictor:
+```python
+new_predictor = injector.inject(my_formulae)
+```
 
 ![kins api](https://raw.githubusercontent.com/psykei/psyki-python/main/wiki/figures/kins/api.svg)
