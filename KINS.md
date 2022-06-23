@@ -32,7 +32,7 @@ This means that the provided formulae will be encoded into ad-hoc layers followi
 For more details about this fuzzification we suggest to read the [paper](https://apice.unibo.it/xwiki/bin/view/Publications/KinsCilc2022).
 User can also specify the _layer_ where to perform the injection.
 
-The user can inject a set of __Formula__e and obtain a new predictor:
+The user can inject a set of __Formula(e)__ and obtain a new predictor:
 ```python
 new_predictor = injector.inject(my_formulae)
 ```
