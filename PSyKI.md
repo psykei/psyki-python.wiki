@@ -1,6 +1,10 @@
 ## Overall design
 
-PSyKI is designed around the concept of __Injector__. An __Injector__ is a SKI algorithm for a specific predictor. The user can _inject_ prior symbolic knowledge encoded in a set of __Formula__ and obtain a new predictor that is able to exploit the knowledge during the training.
+The design of PSyKI is inspired by a common SKI workflow that has been derived analyzing SKI algorithms from the literature.
+
+![SKI workflow](https://raw.githubusercontent.com/psykei/psyki-python/main/wiki/figures/psyki/ski-workflow.svg)
+
+The main entity of PSyKI is the __Injector__. An __Injector__ is a SKI algorithm for a specific predictor. The user can _inject_ prior symbolic knowledge encoded in a set of __Formula__e and obtain a new predictor that is able to exploit the knowledge during the training (and after it).
 
 ## Design
 
