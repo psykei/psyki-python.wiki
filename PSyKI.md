@@ -18,3 +18,6 @@ The main entity of PSyKI is the __Injector__. An __Injector__ is a SKI algorithm
 
 A __Formula__ is a visitable data structure that encodes one logic rule written in a specific logic formalism.
 Right now there is support for Datalog formulae (with negation but without function symbols, aka no recursion).
+A __Fuzzifier__ transforms a __Formula__ into a sub-symbolic object (e.g., ad-hoc layers of neural networks, continuous functions, etc.).
+
+![Formula structure](https://github.com/MatteoMagnini/ski-extraamas-2022/blob/87fc48ed4f306e7688caf6f0f754904e1c9959f4/figures/grammar.svg)
