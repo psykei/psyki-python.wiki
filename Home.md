@@ -9,7 +9,7 @@ This is still a working project, right now there are just two SKI algorithms imp
 ## Useful links
 
 - [Pypi](https://pypi.org/project/psyki/) project page, you can easily install PSyKI `pip install psyki`;
-- [On the Design of PSyKI: A Platform for Symbolic Knowledge Injection into Sub-Symbolic Predictors](https://apice.unibo.it/xwiki/bin/view/Publications/PsykiExtraamas2022), paper of the project;
+- [On the Design of PSyKI](https://apice.unibo.it/xwiki/bin/view/Publications/PsykiExtraamas2022), paper of the project;
 - [Issues](https://github.com/psykei/psyki-python/issues), if you want to help us in the development and maintenance of PSyKI.
 
 ## Wiki
