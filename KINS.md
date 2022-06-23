@@ -41,6 +41,13 @@ new_predictor = injector.inject(my_formulae)
 
 ### Running example
 
+Knowledge provided in form of textual Datalog rules.
+```
+class(PL,PW,SL,SW,setosa) ← PL ≤ 2.28
+class(PL,PW,SL,SW,virginica) ← PL > 2.28 ∧ PW > 1.64
+class(PL,PW,SL,SW,versicolor) ← PL > 2.28 ∧ PW ≤ 1.64
+```
+
 ```python
 import unittest
 from sklearn.datasets import load_iris
